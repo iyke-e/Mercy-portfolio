@@ -18,7 +18,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'Mercy Bosede Joseph — Video Editor & Social Media Manager',
+  title: 'Mercy Joseph — Video Editor & Social Media Manager',
   description:
     'Portfolio of Mercy Bosede Joseph — Video Editor & Social Media Manager specializing in reels, talking-head content, on-camera storytelling, Canva design, copywriting, and organic brand growth.',
 };

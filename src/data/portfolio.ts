@@ -72,7 +72,7 @@ export interface PlanTier {
 }
 
 export const PROFILE = {
-  name: 'Mercy Bosede Joseph',
+  name: 'Mercy Joseph',
   fullName: 'Mercy Bosede Joseph',
   shortName: 'Mercy Joseph',
   monogram: 'MJ',
